@@ -1,0 +1,80 @@
+{
+  "counts": {
+    "records_seen": 14,
+    "records_enumerated": 14,
+    "records_skipped": 0,
+    "records_fetched": 14,
+    "records_unchanged": 0,
+    "records_written": 14,
+    "records_failed": 0,
+    "records_unindexed": 3,
+    "records_pruned": 0,
+    "prune_refused": 0,
+    "collisions": 0,
+    "sources_fetched": 0,
+    "files_written": 0
+  },
+  "timings": {},
+  "upstream_errors": {},
+  "lists": {
+    "failed": [],
+    "unindexed": [
+      {
+        "file": "data/asd-s-series-checklist-s1000d-v-1-0.yaml",
+        "id": "ASD S Series Checklist S1000D (V.1.0)",
+        "error": "Failed to match: expected one of ['ASD-STAN', 'ASD-STE', 'SM', 'S'] at line 1 char 1."
+      },
+      {
+        "file": "data/asd-s-series-checklist-s2000m-v-1-0.yaml",
+        "id": "ASD S Series Checklist S2000M (V.1.0)",
+        "error": "Failed to match: expected one of ['ASD-STAN', 'ASD-STE', 'SM', 'S'] at line 1 char 1."
+      },
+      {
+        "file": "data/asd-s-series-checklist-s3000l-v-1-0.yaml",
+        "id": "ASD S Series Checklist S3000L (V.1.0)",
+        "error": "Failed to match: expected one of ['ASD-STAN', 'ASD-STE', 'SM', 'S'] at line 1 char 1."
+      }
+    ],
+    "pruned": [],
+    "collisions": []
+  },
+  "lists_truncated": [],
+  "started_at": "2026-12-27T10:59:00+08:00",
+  "finished_at": "2026-12-27T10:59:11+08:00",
+  "duration_seconds": 11.133,
+  "version": 1,
+  "dataset": "asd-stan",
+  "repository": "relaton/relaton-data-asd-stan",
+  "run_id": "20261227T025900Z-12293",
+  "source_revision": "",
+  "options": {
+    "output": "/tmp/wave2/relaton-data-asd-stan",
+    "limit": 20,
+    "resume": false,
+    "skip_existing": false,
+    "force": false,
+    "prune": true,
+    "workers": 4,
+    "delay": 1.0,
+    "rows_file": null,
+    "since": null,
+    "index_name": null,
+    "no_index": false,
+    "dry_run": false,
+    "extra": {},
+    "positionals": []
+  },
+  "http": {
+    "requests": 11,
+    "retries": 0,
+    "throttled": 0
+  },
+  "pacing": {
+    "gap": 1.0,
+    "requests": 11,
+    "slept": 1.212,
+    "throttle_rounds": 0,
+    "throttled": 0,
+    "gave_up": false
+  }
+}

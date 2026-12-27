@@ -1,0 +1,44 @@
+= relaton-data-asd-stan
+
+Bibliographic data of ASD-STAN (the ASD standardization body) publications in Relaton YAML format, for the
+`Relaton::AsdStan` flavor of the
+https://github.com/relaton/relaton[relaton] gem.
+
+== Source
+
+ASD-STAN publishes its catalogue as five listing pages on https://www.asd-europe.org/standards-specifications/[asd-europe.org]: the Safety Management System standard (SM-0001, its issues and supplement), the S-Series of Integrated Product Support specifications (S1000D, S2000M, S3000L, S4000P, S5000F, S6000T, SX000i), the S-Series software evaluation checklists, and Simplified Technical English (ASD-STE100). The crawl walks the four document listing pages and the seven specification sites, fourteen records at the 2026-12-27 count.
+
+Only factual bibliographic metadata is copied: the designation, title,
+publication dates, edition, status and the publisher as the source states them.
+
+== Contents
+
+`data/*.yaml`:: one Relaton YAML document per ASD-STAN (the ASD standardization body) document
+`index-v2.yaml`, `index-v2.zip`:: the pubid (`Pubid::AsdStan`)
+  index
+
+The machine index (manifest and shards) is published on GitHub Pages at
+https://relaton.github.io/relaton-data-asd-stan/ and read by
+`Relaton::AsdStan::Bibliography`.
+
+== Crawl
+
+[source,sh]
+----
+bundle install
+bundle exec relaton-fetch asd-stan        # crawl into ./
+bundle exec relaton-fetch check asd-stan  # round-trip check of data/*.yaml
+bundle exec ruby check_data.rb              # the shared check-data workflow
+----
+
+The daily `Crawler` workflow runs `relaton-fetch asd-stan`, records
+`provenance.json` and `crawl-report.json`, and commits the result. `Deploy`
+then publishes the Pages index, and `api.relaton.org ingest` tells the API
+to re-ingest the flavor.
+
+== Workflows
+
+The files in `.github/workflows/` are managed by
+https://github.com/relaton/support[relaton/support] (Cimas), except
+`api-relaton-dispatch.yml`, which this repo owns. Do not edit the synced
+ones here: change the templates in `support/cimas-config/gh-actions/`.

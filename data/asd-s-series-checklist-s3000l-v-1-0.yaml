@@ -1,0 +1,46 @@
+---
+id: ASDSSeriesChecklistS3000LV10
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ASD S Series Checklist S3000L (V.1.0)
+  type: title-main
+- language: en
+  script: Latn
+  content: ASD S Series Checklist S3000L (V.1.0)
+  type: main
+source:
+- type: src
+  content: https://umbraco.asd-europe.org/media/t52aboel/asd-s-series-checklist-s3000l-v10.pdf?rmode=pad&v=1da4f97ecb6a620
+- type: citation
+  content: https://www.asd-europe.org/standards-specifications/integrated-product-support/ips-specification-software-evaluation-checklists/
+docidentifier:
+- content: ASD S Series Checklist S3000L (V.1.0)
+  type: ASD-STAN
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: ASD-STAN
+    abbreviation:
+      content: ASD-STAN
+    identifier:
+    - type: uri
+      content: https://www.asd-europe.org/standards-specifications/
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+ext:
+  doctype:
+    content: standard
+  flavor: asd_stan
