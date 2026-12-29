@@ -1,9 +1,9 @@
 {
   "repository": "relaton/relaton-data-asd-stan",
   "workflow": "Crawler",
-  "run_id": "52412471237",
+  "run_id": "52617732922",
   "run_attempt": "1",
-  "source_revision": "8349894b7c34ff7ee0cc8dd206fd984857c92c53",
+  "source_revision": "0edd9a0b6dc59b565fe75b7365dddd6ec3d97dbc",
   "crawler": "bundle exec relaton-fetch asd-stan",
-  "crawled_at": "2026-12-28T23:56:47Z"
+  "crawled_at": "2026-12-29T21:30:07Z"
 }
