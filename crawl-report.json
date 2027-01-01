@@ -39,14 +39,14 @@
     "collisions": []
   },
   "lists_truncated": [],
-  "started_at": "2026-12-31T21:00:58+00:00",
-  "finished_at": "2026-12-31T21:01:04+00:00",
-  "duration_seconds": 5.728,
+  "started_at": "2027-01-01T21:32:07+00:00",
+  "finished_at": "2027-01-01T21:32:12+00:00",
+  "duration_seconds": 5.754,
   "version": 1,
   "dataset": "asd-stan",
   "repository": "relaton/relaton-data-asd-stan",
-  "run_id": "53037497592",
-  "source_revision": "63987ac6328f688559718ab09efa7b4a00d982c1",
+  "run_id": "53202140174",
+  "source_revision": "f8d17044e0344c5a1b97c6746a2817f7d1f95474",
   "options": {
     "output": ".",
     "limit": null,
@@ -72,7 +72,7 @@
   "pacing": {
     "gap": 0.5,
     "requests": 11,
-    "slept": 0.942,
+    "slept": 0.945,
     "throttle_rounds": 0,
     "throttled": 0,
     "gave_up": false
